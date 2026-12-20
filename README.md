@@ -169,7 +169,7 @@ Review the `backend/.env` file:
 ```env
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/novacart_db
-JWT_SECRET=novacart_super_secret_jwt_key_2026_production
+JWT_SECRET=your_jwt_secret_here
 JWT_EXPIRE=30d
 CLIENT_URL=http://localhost:5173
 ```
